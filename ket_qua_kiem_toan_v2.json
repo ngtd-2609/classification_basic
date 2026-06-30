@@ -1,0 +1,237 @@
+{
+  "dataset": {
+    "total_samples": 320,
+    "class_counts": {
+      "the_thao": 160,
+      "cong_nghe": 160
+    },
+    "avg_tokens": 15.0,
+    "min_tokens": 11,
+    "max_tokens": 21,
+    "median_tokens": 15.0,
+    "vocabulary_size": 1164,
+    "missing_text": 0,
+    "missing_label": 0,
+    "duplicate_raw": 0,
+    "duplicate_normalized": 0,
+    "avg_tokens_cong_nghe": 15.62,
+    "std_tokens_cong_nghe": 1.48,
+    "avg_tokens_the_thao": 14.38,
+    "std_tokens_the_thao": 1.53,
+    "top_terms": {
+      "cong_nghe": [
+        "công",
+        "dụng",
+        "hệ",
+        "phần",
+        "thống",
+        "hệ thống",
+        "nghệ",
+        "công nghệ",
+        "phần mềm",
+        "mềm",
+        "tự",
+        "động",
+        "được",
+        "ứng",
+        "sử"
+      ],
+      "the_thao": [
+        "giải",
+        "đội",
+        "động",
+        "đấu",
+        "viên",
+        "bóng",
+        "vận động",
+        "vận",
+        "động viên",
+        "tuyển",
+        "thủ",
+        "đội tuyển",
+        "nam",
+        "quốc",
+        "tại"
+      ]
+    }
+  },
+  "split": {
+    "test_size": 0.2,
+    "random_state": 42,
+    "stratify": true,
+    "train_count": 256,
+    "test_count": 64,
+    "train_class_counts": {
+      "the_thao": 128,
+      "cong_nghe": 128
+    },
+    "test_class_counts": {
+      "the_thao": 32,
+      "cong_nghe": 32
+    }
+  },
+  "cv_results": {
+    "Naive Bayes": {
+      "accuracy_mean": 0.9141779788838612,
+      "accuracy_std": 0.02887273393641401,
+      "macro_precision_mean": 0.9175972288580985,
+      "macro_precision_std": 0.028090999855926866,
+      "macro_recall_mean": 0.9135384615384616,
+      "macro_recall_std": 0.028932077159398644,
+      "macro_f1_mean": 0.9138618941445028,
+      "macro_f1_std": 0.02906744237690362,
+      "fold_accuracies": [
+        0.8846153846153846,
+        0.9215686274509803,
+        0.9215686274509803,
+        0.9607843137254902,
+        0.8823529411764706
+      ]
+    },
+    "Logistic Regression": {
+      "accuracy_mean": 0.9336349924585219,
+      "accuracy_std": 0.01982706090516438,
+      "macro_precision_mean": 0.9363712507160784,
+      "macro_precision_std": 0.018669703261349545,
+      "macro_recall_mean": 0.9332307692307692,
+      "macro_recall_std": 0.019996449388971032,
+      "macro_f1_mean": 0.9334454830385372,
+      "macro_f1_std": 0.019989384132624563,
+      "fold_accuracies": [
+        0.9230769230769231,
+        0.9411764705882353,
+        0.9411764705882353,
+        0.9607843137254902,
+        0.9019607843137255
+      ]
+    },
+    "Linear SVM": {
+      "accuracy_mean": 0.9102564102564102,
+      "accuracy_std": 0.03383426821794259,
+      "macro_precision_mean": 0.9122122674926272,
+      "macro_precision_std": 0.034784130494824844,
+      "macro_recall_mean": 0.9098461538461539,
+      "macro_recall_std": 0.033760030286870524,
+      "macro_f1_mean": 0.9100898262494006,
+      "macro_f1_std": 0.033838540029496045,
+      "fold_accuracies": [
+        0.8846153846153846,
+        0.9607843137254902,
+        0.8823529411764706,
+        0.9411764705882353,
+        0.8823529411764706
+      ]
+    }
+  },
+  "best_model_cv": "Logistic Regression",
+  "test_results": {
+    "Dummy most_frequent": {
+      "accuracy": 0.5,
+      "macro_precision": 0.25,
+      "macro_recall": 0.5,
+      "macro_f1": 0.3333333333333333,
+      "weighted_precision": 0.25,
+      "weighted_recall": 0.5,
+      "weighted_f1": 0.3333333333333333,
+      "confusion_matrix": [
+        [
+          32,
+          0
+        ],
+        [
+          32,
+          0
+        ]
+      ]
+    },
+    "Dummy stratified": {
+      "accuracy": 0.453125,
+      "macro_precision": 0.4527093596059113,
+      "macro_recall": 0.453125,
+      "macro_f1": 0.45192072424761437,
+      "weighted_precision": 0.4527093596059113,
+      "weighted_recall": 0.453125,
+      "weighted_f1": 0.45192072424761437,
+      "confusion_matrix": [
+        [
+          13,
+          19
+        ],
+        [
+          16,
+          16
+        ]
+      ]
+    },
+    "Naive Bayes": {
+      "accuracy": 0.953125,
+      "macro_precision": 0.9535679374389052,
+      "macro_recall": 0.953125,
+      "macro_f1": 0.9531135531135531,
+      "weighted_precision": 0.9535679374389052,
+      "weighted_recall": 0.953125,
+      "weighted_f1": 0.9531135531135531,
+      "confusion_matrix": [
+        [
+          31,
+          1
+        ],
+        [
+          2,
+          30
+        ]
+      ]
+    },
+    "Logistic Regression": {
+      "accuracy": 0.953125,
+      "macro_precision": 0.9571428571428571,
+      "macro_recall": 0.953125,
+      "macro_f1": 0.9530217763640811,
+      "weighted_precision": 0.9571428571428571,
+      "weighted_recall": 0.953125,
+      "weighted_f1": 0.9530217763640811,
+      "confusion_matrix": [
+        [
+          32,
+          0
+        ],
+        [
+          3,
+          29
+        ]
+      ]
+    },
+    "Linear SVM": {
+      "accuracy": 0.984375,
+      "macro_precision": 0.9848484848484849,
+      "macro_recall": 0.984375,
+      "macro_f1": 0.9843711843711844,
+      "weighted_precision": 0.9848484848484849,
+      "weighted_recall": 0.984375,
+      "weighted_f1": 0.9843711843711844,
+      "confusion_matrix": [
+        [
+          32,
+          0
+        ],
+        [
+          1,
+          31
+        ]
+      ]
+    }
+  },
+  "classification_reports": {
+    "Naive Bayes": "              precision    recall  f1-score   support\n\n   Công nghệ       0.94      0.97      0.95        32\n    Thể thao       0.97      0.94      0.95        32\n\n    accuracy                           0.95        64\n   macro avg       0.95      0.95      0.95        64\nweighted avg       0.95      0.95      0.95        64\n",
+    "Logistic Regression": "              precision    recall  f1-score   support\n\n   Công nghệ       0.91      1.00      0.96        32\n    Thể thao       1.00      0.91      0.95        32\n\n    accuracy                           0.95        64\n   macro avg       0.96      0.95      0.95        64\nweighted avg       0.96      0.95      0.95        64\n",
+    "Linear SVM": "              precision    recall  f1-score   support\n\n   Công nghệ       0.97      1.00      0.98        32\n    Thể thao       1.00      0.97      0.98        32\n\n    accuracy                           0.98        64\n   macro avg       0.98      0.98      0.98        64\nweighted avg       0.98      0.98      0.98        64\n"
+  },
+  "error_analysis": {
+    "total_errors": 7,
+    "errors_by_model": {
+      "Naive Bayes": 3,
+      "Logistic Regression": 3,
+      "Linear SVM": 1
+    }
+  }
+}

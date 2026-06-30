@@ -1,0 +1,4 @@
+﻿Mo_hinh,CV_Accuracy_mean,CV_Accuracy_std,CV_MacroF1_mean,CV_MacroF1_std,Test_Accuracy,Test_MacroF1,Test_MacroPrecision,Test_MacroRecall
+Naive Bayes,91.42,2.89,91.39,2.91,95.31,95.31,95.36,95.31
+Logistic Regression,93.36,1.98,93.34,2.0,95.31,95.3,95.71,95.31
+Linear SVM,91.03,3.38,91.01,3.38,98.44,98.44,98.48,98.44
