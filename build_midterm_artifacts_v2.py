@@ -348,7 +348,7 @@ def main():
     ve_phan_bo_du_lieu(df, IMAGES_DIR / "phan_bo_du_lieu_v2.png")
     ve_phan_bo_do_dai(df, IMAGES_DIR / "phan_bo_do_dai_van_ban.png")
     ve_top_tu(X, y, "the_thao", 20, IMAGES_DIR / "top_tu_the_thao.png")
-    ve_top_tu(X, y, "cong_nghe", 20, IMAGES_DIR / "top_tu_kinh_te.png")
+    ve_top_tu(X, y, "cong_nghe", 20, IMAGES_DIR / "top_tu_cong_nghe.png")
 
     # --- Top terms ---
     top_terms = {}
@@ -534,7 +534,7 @@ def main():
     print(f"  - images/phan_bo_du_lieu_v2.png")
     print(f"  - images/phan_bo_do_dai_van_ban.png")
     print(f"  - images/top_tu_the_thao.png")
-    print(f"  - images/top_tu_kinh_te.png")
+    print(f"  - images/top_tu_congnghe.png")
     print(f"  - images/so_sanh_cross_validation.png")
     print(f"  - images/so_sanh_metrics_test.png")
     print(f"  - images/confusion_matrix_v2.png")
